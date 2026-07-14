@@ -1,0 +1,381 @@
+:root {
+    --bg-color: #0b0f19;
+    --card-bg: #ffffff;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --accent-color: #3b82f6;
+    --accent-hover: #2563eb;
+    --border-light: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+/* --- STRUCTURE 3D DU LIVRE --- */
+.book {
+    width: 440px;
+    height: 600px;
+    position: relative;
+    transform-style: preserve-3d;
+    perspective: 2000px;
+}
+
+/* Pages individuelles */
+.book-page {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transform-style: preserve-3d;
+    transform-origin: left center;
+    transition: transform 0.85s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Faces avant et arrière */
+.page-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    background-color: var(--card-bg);
+    padding: 35px 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.page-face.front {
+    border-radius: 0 12px 12px 0;
+    z-index: 2;
+    transform: rotateY(0deg);
+}
+
+.page-face.back {
+    border-radius: 12px 0 0 12px;
+    transform: rotateY(180deg);
+}
+
+/* Rotation de la page */
+.book-page.is-flipped {
+    transform: rotateY(-180deg);
+}
+
+/* --- DESIGN DES COUVERTURES --- */
+.cover-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #fff;
+    padding: 30px;
+}
+
+.cover-content.back-cover {
+    border-radius: 12px 0 0 12px;
+}
+
+.brand-tag {
+    background: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.book-title {
+    margin: 25px 0;
+}
+
+.book-title h1 {
+    font-size: 2rem;
+}
+
+.book-title h3 {
+    color: #93c5fd;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.cover-desc {
+    color: #94a3b8;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+/* --- INTERIEUR DES PAGES --- */
+.page-inner {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.section-title {
+    font-size: 1.3rem;
+    color: var(--text-primary);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+.page-number {
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+/* Profil */
+.profile-section {
+    text-align: center;
+}
+
+.profile-pic {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: var(--border-light);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    color: var(--accent-color);
+    margin-bottom: 12px;
+}
+
+.job-title {
+    color: var(--accent-color);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 10px 0;
+}
+
+.social-links a {
+    color: var(--text-secondary);
+}
+
+.profile-bio {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-action {
+    flex: 1;
+    padding: 8px;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    text-decoration: none;
+    background-color: var(--accent-color);
+    color: #fff;
+    font-weight: bold;
+}
+
+.btn-action.btn-outline {
+    background-color: transparent;
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+}
+
+/* Chronologies (Expériences & Éducation) */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 10px;
+}
+
+.timeline-icon {
+    color: var(--accent-color);
+    font-size: 1.1rem;
+}
+
+.timeline-details .date {
+    font-size: 0.75rem;
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+.timeline-details h4 {
+    font-size: 0.9rem;
+    margin: 2px 0;
+}
+
+.timeline-details p {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+/* Services */
+.services-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.service-card {
+    border: 1px solid var(--border-light);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.service-card .icon {
+    font-size: 1.5rem;
+    color: var(--accent-color);
+}
+
+.service-card h3 {
+    font-size: 0.85rem;
+    margin: 4px 0;
+}
+
+.service-card p {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+/* Compétences */
+.skills-category h4 {
+    font-size: 0.8rem;
+    margin-bottom: 6px;
+    color: var(--text-secondary);
+}
+
+.skills-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.badge {
+    background-color: var(--border-light);
+    font-size: 0.75rem;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+/* Liste des projets */
+.projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.project-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--border-light);
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.project-item h5 {
+    font-size: 0.8rem;
+}
+
+.project-item p {
+    font-size: 0.7rem;
+    color: var(--text-secondary);
+}
+
+.view-btn {
+    font-size: 0.7rem;
+    background-color: var(--text-primary);
+    color: #fff;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* Formulaire */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 8px;
+    border: 1px solid var(--border-light);
+    border-radius: 4px;
+    font-size: 0.75rem;
+}
+
+/* Boutons generiques */
+.btn {
+    background-color: var(--accent-color);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Barre de navigation */
+.navigation-controls {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-btn {
+    background-color: #1e293b;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}

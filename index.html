@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio Book </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="book">
+
+            <div class="book-page" id="page-1" style="z-index: 6;">
+                <div class="page-face front">
+                    <div class="cover-content">
+                        <span class="brand-tag">CODE & ANALYTICS</span>
+                        <div class="book-title">
+                            <h1>Mon Portfolio</h1>
+                            <h3>Développeur Web & SEO</h3>
+                        </div>
+                        <p class="cover-desc">
+                            Une fusion unique de développement web (WordPress/PrestaShop) et d'optimisations de visibilité SEO.
+                        </p>
+                        <button class="btn btn-next" onclick="nextPage()">
+                            Ouvrir le Portfolio <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="page-face back">
+                    <div class="page-inner">
+                        <div class="profile-section">
+                            <div class="profile-pic">
+                                <i class="fa-solid fa-user-gear"></i>
+                            </div>
+                            <h2>Digital Growth Builder</h2>
+                            <p class="job-title">Développeur Web & Community Manager</p>
+                            <div class="social-links">
+                                <a href="#"><i class="fa-brands fa-github"></i></a>
+                                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                            </div>
+                            <p class="profile-bio">
+                                Spécialisé dans le développement WordPress/PrestaShop,le Developpement Web & IA, le marketing digital, et le tracking analytique.
+                            </p>
+                            <div class="profile-actions">
+                                <a href="#" class="btn-action">Download CV</a>
+                                <button class="btn-action btn-outline" onclick="goToContact()">Me Contacter</button>
+                            </div>
+                        </div>
+                        <span class="page-number">2</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="book-page" id="page-2" style="z-index: 5;">
+                <div class="page-face front">
+                    <div class="page-inner">
+                        <h2 class="section-title">Experience</h2>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-icon"><i class="fa-solid fa-briefcase"></i></div>
+                                <div class="timeline-details">
+                                    <span class="date">2026 - Présent</span>
+                                    <h4>Consultant SEO & Dev Indépendant</h4>
+                                    <p>Audits techniques, tracking GA4, création de structures personnalisées sur WordPress.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-icon"><i class="fa-solid fa-briefcase"></i></div>
+                                <div class="timeline-details">
+                                    <span class="date">2023 - 2025</span>
+                                    <h4>Développeur E-commerce</h4>
+                                    <p>Configuration de boutiques PrestaShop et intégration de systèmes de paiement.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="page-number">3</span>
+                    </div>
+                </div>
+                <div class="page-face back">
+                    <div class="page-inner">
+                        <h2 class="section-title">Education</h2>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                                <div class="timeline-details">
+                                    <span class="date">2024 - 2026</span>
+                                    <h4>Management Informatisé</h4>
+                                    <p>Gestion de projets SI et marketing digital.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                                <div class="timeline-details">
+                                    <span class="date">2021 - 2023</span>
+                                    <h4>DUT Informatique</h4>
+                                    <p>Bases du développement web, algorithmes et bases de données.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="page-number">4</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="book-page" id="page-3" style="z-index: 4;">
+                <div class="page-face front">
+                    <div class="page-inner">
+                        <h2 class="section-title">My Services</h2>
+                        <div class="services-grid">
+                            <div class="service-card">
+                                <i class="fa-brands fa-wordpress icon"></i>
+                                <h3>Web Development</h3>
+                                <p>Création de sites dynamiques et d'e-commerces optimisés.</p>
+                            </div>
+                            <div class="service-card">
+                                <i class="fa-solid fa-magnifying-glass-chart icon"></i>
+                                <h3>SEO Technique</h3>
+                                <p>Indexation, optimisation sémantique et rapports de positionnement.</p>
+                            </div>
+                        </div>
+                        <span class="page-number">5</span>
+                    </div>
+                </div>
+                <div class="page-face back">
+                    <div class="page-inner">
+                        <h2 class="section-title">My Services (Suite)</h2>
+                        <div class="services-grid">
+                            <div class="service-card">
+                                <i class="fa-solid fa-chart-line icon"></i>
+                                <h3>Web Analytics</h3>
+                                <p>Configuration d'entonnoirs de conversion et de plans de taggage GA4.</p>
+                            </div>
+                            <div class="service-card">
+                                <i class="fa-solid fa-wand-magic-sparkles icon"></i>
+                                <h3>Digital Marketing</h3>
+                                <p>Création d'identités visuelles et supports publicitaires.</p>
+                            </div>
+                        </div>
+                        <span class="page-number">6</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="book-page" id="page-4" style="z-index: 3;">
+                <div class="page-face front">
+                    <div class="page-inner">
+                        <h2 class="section-title">My Skills</h2>
+                        <div class="skills-category">
+                            <h4>Front-End & CMS</h4>
+                            <div class="skills-icons">
+                                <span class="badge"><i class="fa-brands fa-html5"></i> HTML5</span>
+                                <span class="badge"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                                <span class="badge"><i class="fa-brands fa-js"></i> JS</span>
+                                <span class="badge"><i class="fa-brands fa-wordpress"></i> WordPress</span>
+                            </div>
+                            <h4 style="margin-top:20px;">SEO & Back-End</h4>
+                            <div class="skills-icons">
+                                <span class="badge"><i class="fa-solid fa-chart-line"></i> Analytics</span>
+                                <span class="badge"><i class="fa-solid fa-search"></i> SEO Audits</span>
+                                <span class="badge"><i class="fa-brands fa-php"></i> PrestaShop</span>
+                            </div>
+                        </div>
+                        <span class="page-number">7</span>
+                    </div>
+                </div>
+                <div class="page-face back">
+                    <div class="page-inner">
+                        <h2 class="section-title">Latest Project</h2>
+                        <div class="project-featured">
+                            <div class="project-img-placeholder">
+                                <i class="fa-solid fa-chart-pie"></i>
+                                <p>[Dashboard SEO & Analytics]</p>
+                            </div>
+                            <h4>SEO Analytics Hub</h4>
+                            <p class="proj-desc">Plateforme d'analyse de données connectée à l'API GA4.</p>
+                            <div class="proj-techs">
+                                <span>JavaScript</span> <span>GA4 API</span>
+                            </div>
+                        </div>
+                        <span class="page-number">8</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="book-page" id="page-5" style="z-index: 2;">
+                <div class="page-face front">
+                    <div class="page-inner">
+                        <h2 class="section-title">My Projects</h2>
+                        <div class="projects-list">
+                            <div class="project-item">
+                                <div>
+                                    <h5>EcoShop PrestaShop</h5>
+                                    <p>Boutique e-commerce optimisée SEO.</p>
+                                </div>
+                                <a href="#" class="view-btn">View</a>
+                            </div>
+                            <div class="project-item">
+                                <div>
+                                    <h5>Custom Theme WordPress</h5>
+                                    <p>Intégration et widgets dynamiques.</p>
+                                </div>
+                                <a href="#" class="view-btn">View</a>
+                            </div>
+                        </div>
+                        <span class="page-number">9</span>
+                    </div>
+                </div>
+                <div class="page-face back">
+                    <div class="page-inner">
+                        <h2 class="section-title">Contact Me!</h2>
+                        <form class="contact-form" onsubmit="event.preventDefault(); alert('Message envoyé !');">
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="you@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Your Message</label>
+                                <textarea placeholder="Tell me about your project..." rows="3" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-submit">Send Message</button>
+                        </form>
+                        <span class="page-number">10</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="book-page" id="page-6" style="z-index: 1;">
+                <div class="page-face front">
+                    <div class="page-inner">
+                        <h2 class="section-title">Get In Touch</h2>
+                        <div class="get-touch-list">
+                            <div class="touch-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>
+                                    <h5>Location</h5>
+                                    <p>Sénégal - Remote OK</p>
+                                </div>
+                            </div>
+                            <div class="touch-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <h5>Email</h5>
+                                    <p>votre.email@domaine.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="page-number">11</span>
+                    </div>
+                </div>
+                <div class="page-face back">
+                    <div class="cover-content back-cover">
+                        <div class="closing-logo">
+                            <i class="fa-solid fa-terminal"></i>
+                        </div>
+                        <h2>Thank you.</h2>
+                        <p>Disponible pour de nouvelles opportunités.</p>
+                        <button class="btn btn-prev" onclick="goToStart()">
+                            <i class="fa-solid fa-rotate-left"></i> Recommencer
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="navigation-controls">
+            <button class="nav-btn" id="prev-btn" onclick="prevPage()"><i class="fa-solid fa-chevron-left"></i> Précédent</button>
+            <button class="nav-btn" id="next-btn" onclick="nextPage()"><i class="fa-solid fa-chevron-right"></i> Suivant</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
